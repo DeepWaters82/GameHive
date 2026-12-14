@@ -1,0 +1,1 @@
+Première version publiée : détection des jeux, grille, recherche, tri, dossiers animés, icônes système, à thème ou d’un pack, Material You ou thème miel.

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thème miel de Game Hive, couleur du logo (#F7A21B) : utilisé quand Material You est désactivé, et avant Android 12. -->
+<resources>
+    <color name="honey_primary">#FFB94D</color>
+    <color name="honey_on_primary">#452B00</color>
+    <color name="honey_primary_container">#F7A21B</color>
+    <color name="honey_on_primary_container">#251400</color>
+    <color name="honey_secondary_container">#5C4320</color>
+    <color name="honey_on_secondary_container">#FFDDB4</color>
+    <color name="honey_tertiary_container">#46491A</color>
+    <color name="honey_on_tertiary_container">#E3E7A6</color>
+    <color name="honey_surface">#17120C</color>
+    <color name="honey_surface_container">#241D15</color>
+    <color name="honey_surface_container_high">#2F271E</color>
+    <color name="honey_surface_container_highest">#3A3128</color>
+    <color name="honey_on_surface">#EFE0D2</color>
+    <color name="honey_on_surface_variant">#D7C3B2</color>
+    <color name="honey_outline">#A08D7E</color>
+    <color name="honey_outline_variant">#52453A</color>
+</resources>

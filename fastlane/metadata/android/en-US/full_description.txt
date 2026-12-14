@@ -1,0 +1,13 @@
+<p>Game Hive gathers all the games on your phone in one grid, so you can launch them from a single place. French interface, Material You or the honey theme of the logo.</p>
+
+<ul>
+<li><b>Automatic detection</b> of installed games (Android “game” category); optionally also apps built with a game engine (Unity, Unreal, Godot…).</li>
+<li><b>Updates by itself</b> after an app is installed or uninstalled.</li>
+<li><b>Add and remove</b> any app by hand.</li>
+<li><b>Folders</b> to sort your games (Emulation, Gacha, RPG…), with an icon preview.</li>
+<li><b>Search</b> by name, accents ignored; <b>sorting</b> A→Z, Z→A, recently played or recently installed.</li>
+<li><b>Icons</b> of your choice: system icons, Material You themed icons (Android 13+) or an ADW/Nova icon pack.</li>
+<li>Long press on a game: Play, Move to folder, Remove, App info, Uninstall.</li>
+</ul>
+
+<p>No account, no ads, no Internet permission, no dependencies: the APK is about 125 KB.</p>

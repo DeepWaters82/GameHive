@@ -1,0 +1,1 @@
+First public release: game detection, grid, search, sorting, animated folders, system, themed or icon-pack icons, Material You or honey theme.

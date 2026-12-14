@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo Game Hive : hexagone miel en bandes, manette noire (croix et boutons miel). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group>
+        <clip-path android:pathData="M54,22 L81.71,38 L81.71,70 L54,86 L26.29,70 L26.29,38 Z" />
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M0,0 H108 V108 H0 Z M0,30.2 H108 V32.6 H0 Z M0,38.4 H108 V40.8 H0 Z M0,75.4 H108 V77.8 H0 Z M0,71 L38.43,71 L44.93,63 L63.07,63 L69.57,71 L108,71 L108,73.4 L68.43,73.4 L61.93,65.4 L46.07,65.4 L39.57,73.4 L0,73.4 Z M28,52 L33.5,44 L41,44 L43.5,46.5 L64.5,46.5 L67,44 L74.5,44 L80,52 L80,60.5 L75,68 L71,68 L64.5,60 L43.5,60 L37,68 L33,68 L28,60.5 Z" />
+    </group>
+    <path android:fillColor="#FFFFFF" android:pathData="M34.5,51.4 H44.5 V54.6 H34.5 Z M37.9,48 H41.1 V58 H37.9 Z M66.8,49.4 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 Z M63.2,53 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 Z M70.4,53 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 Z M66.8,56.6 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 Z" />
+</vector>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Hive" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorControlActivated">@color/primary</item>
+        <item name="android:textColorHighlight">@color/primary_container</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <!-- Feuilles et boîtes de dialogue : fenêtre transparente, le contenu dessine sa forme. -->
+    <style name="Theme.Hive.Dialog" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.32</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:colorControlActivated">@color/primary</item>
+        <item name="android:textColorHighlight">@color/primary_container</item>
+        <item name="android:windowMinWidthMajor">0%</item>
+        <item name="android:windowMinWidthMinor">0%</item>
+    </style>
+
+    <!-- Thème miel (Material You désactivé) : appliqué par Context.applyHoney(). -->
+    <style name="HoneyOverlay" parent="">
+        <item name="android:windowBackground">@color/honey_surface</item>
+        <item name="android:colorBackground">@color/honey_surface</item>
+        <item name="android:colorAccent">@color/honey_primary</item>
+        <item name="android:colorPrimary">@color/honey_primary</item>
+        <item name="android:colorControlActivated">@color/honey_primary</item>
+        <item name="android:textColorHighlight">@color/honey_primary_container</item>
+    </style>
+
+    <style name="Theme.Hive.Sheet" parent="Theme.Hive.Dialog">
+        <item name="android:windowAnimationStyle">@style/HiveSheetAnim</item>
+    </style>
+
+    <style name="HiveSheetAnim" parent="">
+        <item name="android:windowEnterAnimation">@anim/sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/sheet_out</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Avant Android 12 : pas de couleurs dynamiques, thème miel. -->
+<resources>
+    <color name="primary">@color/honey_primary</color>
+    <color name="on_primary">@color/honey_on_primary</color>
+    <color name="primary_container">@color/honey_primary_container</color>
+    <color name="on_primary_container">@color/honey_on_primary_container</color>
+    <color name="secondary_container">@color/honey_secondary_container</color>
+    <color name="on_secondary_container">@color/honey_on_secondary_container</color>
+    <color name="tertiary_container">@color/honey_tertiary_container</color>
+    <color name="on_tertiary_container">@color/honey_on_tertiary_container</color>
+    <color name="surface">@color/honey_surface</color>
+    <color name="surface_container">@color/honey_surface_container</color>
+    <color name="surface_container_high">@color/honey_surface_container_high</color>
+    <color name="surface_container_highest">@color/honey_surface_container_highest</color>
+    <color name="on_surface">@color/honey_on_surface</color>
+    <color name="on_surface_variant">@color/honey_on_surface_variant</color>
+    <color name="outline">@color/honey_outline</color>
+    <color name="outline_variant">@color/honey_outline_variant</color>
+</resources>
